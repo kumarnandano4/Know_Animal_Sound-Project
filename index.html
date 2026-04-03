@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Know Your Animal Sound</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<style>
+.custom-btn:hover {
+  background-color: #a6a9ab; /* halka grey */
+  border-color: black;
+}
+</style>
+
+</head>
+<body>
+<div class="container vh-100 d-flex justify-content-center align-items-center w-75">
+    <div class="shadow-lg bg-white w-100 h-75  p-5 ">
+<h1 class=" fw-bold border text-center rounded"> Animal Sound</h1>
+<p class="fw-bold text-center">Welcome to "Know Your Animal Sound "! Enter an animal name below to discover the sound it makes:</p>
+   
+<div class="row align-content-center">
+
+    <div class="col-12 col-md-2 mb-2 text-md-end pt-2 ">
+        <label for="" class="fw-bold ">Enter Animal Name:</label>
+    </div>
+
+    <div class="col-12 col-md-5 mb-2">
+        <input type="text" class="rounded form-control" placeholder="Animal Name" id="animalName">
+    </div>
+
+    <div class="col-12 col-md-5 mb-2">
+        <button class="btn border border-dark w-100 custom-btn" id="getSound">Get Sound</button>
+
+    </div>
+</div>
+
+
+<div class="text-center fw-bold mt-5" id="Result">
+    Result
+</div>
+
+</div>
+
+</div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="./script.js"></script>
+</body>
+</html>
